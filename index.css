@@ -1,0 +1,326 @@
+body {
+    margin: 0;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: #1B244A#
+}
+
+.container {
+
+    display: flex;
+    justify-content: space-around;
+    width: 575px;
+    height: 385px;
+    background-color: #1B244A;
+}
+
+#home-text {
+    width: 149px;
+    height: 36px;
+
+    font-family: 'Verdana';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 36px;
+    text-align: center;
+
+    color: #EEEEEE;
+}
+
+#away-text {
+    /* board-title-home */
+
+    width: 149px;
+    height: 36px;
+
+    font-family: 'Verdana';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 36px;
+    text-align: center;
+
+    color: #EEEEEE;
+
+
+}
+
+
+#home-score {
+    background: #0a0001;
+    font-size: 90px;
+    color: #F94F6D;
+    width: 120px;
+    margin: 20px;
+
+    width: 117px;
+    height: 120px;
+
+    font-family: 'Cursed Timer ULiL';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 90px;
+    line-height: 127px;
+    text-align: center;
+
+    color: #F94F6D;
+
+
+}
+
+#away-score {
+    background: #0a0001;
+    font-size: 90px;
+    color: #F94F6D;
+    width: 120px;
+    margin: 20px;
+
+    width: 117px;
+    height: 120px;
+
+    font-family: 'Cursed Timer ULiL';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 90px;
+    line-height: 127px;
+    text-align: center;
+
+    color: #F94F6D;
+
+
+}
+
+#home-board,
+#away-board {
+    background: #0a0001;
+    height: 120px;
+    width: 155px;
+    margin-bottom: 25px;
+}
+
+button {
+    background: none;
+}
+
+#home1pt {
+    width: 45px;
+    height: 45px;
+    left: 82px;
+    top: 271px;
+
+
+
+    /* +1 */
+
+    font-family: 'Cursed Timer ULiL';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    text-align: center;
+
+    color: #9AABD8;
+
+
+
+    /* Rectangle 4 */
+
+    box-sizing: border-box;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+}
+
+#home2pt {
+    /* plus-two-point */
+
+    width: 45px;
+    height: 45px;
+
+
+
+    /* +2 */
+    font-family: 'Cursed Timer ULiL';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    /* or 155% */
+    text-align: center;
+
+    color: #9AABD8;
+
+
+
+    /* Rectangle 5 */
+
+    box-sizing: border-box;
+    border: 2px solid #9AABD8;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+    border-radius: 5px;
+
+}
+
+#home3pt {
+    /* plus-three-point */
+
+    width: 45px;
+    height: 45px;
+
+    /* +3 */
+
+    font-family: 'Cursed Timer ULiL';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    /* or 155% */
+    text-align: center;
+
+    color: #9AABD8;
+
+    /* Rectangle 6 */
+
+    box-sizing: border-box;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+}
+
+
+#away1pt {
+    /* plus-one-point */
+    width: 45px;
+    height: 45px;
+
+
+    /* +1 */
+    font-family: 'Cursed Timer ULiL';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    /* or 155% */
+    text-align: center;
+
+    color: #9AABD8;
+
+
+
+    /* Rectangle 4 */
+
+    box-sizing: border-box;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+}
+
+#away2pt {
+    /* plus-two-point */
+    width: 45px;
+    height: 45px;
+    /* +2 */
+    font-family: 'Cursed Timer ULiL';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    /* or 155% */
+    text-align: center;
+
+    color: #9AABD8;
+
+
+
+    /* Rectangle 5 */
+
+    box-sizing: border-box;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+}
+
+#away3pt {
+    /* plus-two-point */
+    width: 45px;
+    height: 45px;
+
+    /* +2 */
+    font-family: 'Cursed Timer ULiL';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    text-align: center;
+
+    color: #9AABD8;
+
+
+
+    /* Rectangle 5 */
+
+    box-sizing: border-box;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+}
+
+#home-btns,
+#away-btns {
+    display: flex;
+    gap: 5px;
+    width: 155px;
+    margin: 0 auto;
+}
+
+#home-btns button,
+#away-btns button {
+    flex: 1;
+    /* stretch to share space */
+    margin: 0 2px;
+    /* small gap */
+    height: 45px;
+    font-family: 'Cursed Timer ULiL';
+    font-size: 18px;
+    color: #9AABD8;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    background: none;
+    text-align: center;
+}
+
+
+.reset-div {
+    display: flex;
+    justify-content: center;
+    margin-top: 280px;
+}
+
+#reset-btn {
+    width: 90px;
+    /* match scoreboard */
+    height: 45px;
+    font-family: 'Cursed Timer ULiL';
+    font-size: 18px;
+    color: #9AABD8;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    background: none;
+    
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    /* or 155% */
+    text-align: center;
+
+    color: #9AABD8;
+
+
+}
+
